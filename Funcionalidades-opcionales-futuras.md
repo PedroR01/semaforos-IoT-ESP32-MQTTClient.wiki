@@ -1,0 +1,1 @@
+- Cuando se detecta un accidente, retomar los previos y posteriores x minutos, y guardarlos/enviarlos.
